@@ -1,0 +1,45 @@
+# Source files
+src/
+*.ts
+!*.d.ts
+
+# Config files
+tsconfig.json
+tsconfig.esm.json
+.gitignore
+.npmignore
+
+# Documentation
+*.md
+!README.md
+
+# Testing
+test/
+tests/
+*.test.ts
+*.spec.ts
+coverage/
+
+# Development
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build tools
+node_modules/
+.pnp
+.pnp.js
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+

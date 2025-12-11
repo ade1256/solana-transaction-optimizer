@@ -1,0 +1,59 @@
+{
+  "name": "solana-transaction-optimizer",
+  "version": "1.0.0",
+  "description": "Optimize Solana transactions by chunking large transactions into smaller batches. Supports multiple signers, complex instructions, and adaptive sizing.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "solana",
+    "transaction",
+    "optimizer",
+    "chunking",
+    "batch",
+    "web3",
+    "blockchain",
+    "crypto"
+  ],
+  "author": "ade1256 <adeprasetyo174@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ade1256/solana-transaction-optimizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ade1256/solana-transaction-optimizer/issues"
+  },
+  "homepage": "https://github.com/ade1256/solana-transaction-optimizer#readme",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "@solana/web3.js": "^1.95.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
+
